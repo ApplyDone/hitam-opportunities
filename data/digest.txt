@@ -1,9 +1,7 @@
 HITAM Opportunities
-*Open roles this week* (2026-12-01)
+*Open roles this week* (2026-12-02)
 Hyderabad + India-remote, internships and 0–2 years only.
 
-• [Intern] People Operations Intern — Wise, Hyderabad
-  https://jobs.smartrecruiters.com/wise/744000164082329
 • [Intern] Customer Threat Advisor - Intern (Offensive) — CloudSEK, Bengaluru
   https://job-boards.greenhouse.io/cloudsek/jobs/6272366004
 • [Intern] Product Specialist - Intern — CloudSEK, Bengaluru
@@ -38,9 +36,7 @@ Hyderabad + India-remote, internships and 0–2 years only.
   https://jobs.lever.co/hevodata/993a3ed3-3014-432f-b0f4-28d300d58d9a
 • [Intern] Junior AI Engineer — TrackMind, Hyderabad
   https://jobs.lever.co/trackmind/ad66c0ec-1ae9-47cb-9d5d-83ae1cb6d200
-• [Intern] Software Engineer (CPD) - Winter Intern — Rubrik, Bangalore
-  https://www.rubrik.com/company/careers/departments/job.8166537?gh_jid=8166537
-• [Intern] ENG Project/ Program - Intern — Rubrik, Bangalore
-  https://www.rubrik.com/company/careers/departments/job.8166514?gh_jid=8166514
+• [Intern] Security Consultant Intern — CloudSEK, Bengaluru
+  https://job-boards.greenhouse.io/cloudsek/jobs/6115382004
 
 Full list, match scores and resume help: open the HITAM Opportunities app.
